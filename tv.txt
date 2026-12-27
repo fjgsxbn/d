@@ -1,7 +1,7 @@
-河北卫视,https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1798343288&k=192f7a8e6750d05141e6f2156fbf974a
-经济生活,https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1798343288&k=880b95a2ccdf924042a1f1b34f662e99
-河北都市,https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1798343288&k=aef8746b29c7cdb94b3c118426b6f655
-文旅体育,https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1798343288&k=1fb83afc96272ab25572f5283726f026
-少儿科教,https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1798343288&k=b9a59490e8b9adf47dfe041c60e01e25
-三农频道,https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1798343288&k=abccf41e88a7751207fcc044319248f6
-三佳购物,https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1798343288&k=052d3d4c34b47c87e817dc6651c8f4fd
+河北卫视,https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1798365049&k=3b005c4b36b95337fb920e5e03e025f7
+经济生活,https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1798365049&k=baec382f543b81fdeedb717a196ddabe
+河北都市,https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1798365049&k=8f89a117256b9df875de6574fd0881ab
+文旅体育,https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1798365049&k=02dbb869015a660e3366dc0ff4dfa36e
+少儿科教,https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1798365049&k=f6aba8471f7f6fdbd756a3c9e8c6accb
+三农频道,https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1798365049&k=8f6969212c17457bfcfd43be066bf0cc
+三佳购物,https://tv.pull.hebtv.com/zhibo/sanjiagouwu.m3u8?t=1798365049&k=df8aa58f2dc468edcc0f488a45d08203
